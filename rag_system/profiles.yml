@@ -1,0 +1,14 @@
+rag_system:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: "acct" # e.g., xy12345.us-east-1
+      user: "uid"
+      password: "pwd"
+      role: ACCOUNTADMIN  # Or the role you granted Cortex access to
+      warehouse: RAG_WH
+      database: bookbrain
+      schema: RAW
+      threads: 4
+      client_session_keep_alive: False
